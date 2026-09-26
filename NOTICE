@@ -1,0 +1,17 @@
+jgs-med-device-knowledge-packs: Public Domain (US Government work).
+    Per-pack licence basis lives in that repo's catalog.json and pack LICENSE files.
+
+jgs-aviation-knowledge-packs: Public Domain (US Government work) + MIT signpost.
+    Per-pack licence basis lives in that repo's catalog.json and pack LICENSE files.
+
+jgs-uk-defence-knowledge-packs: Open Government Licence v3.0.
+    Per-pack licence basis lives in that repo's catalog.json and pack LICENSE files.
+
+jgs-automotive-knowledge-packs: Public Domain (US Government work) + MIT signposts.
+    Per-pack licence basis lives in that repo's catalog.json and pack LICENSE files.
+
+jgs-nuclear-knowledge-packs: Public Domain (US Government work).
+    Per-pack licence basis lives in that repo's catalog.json and pack LICENSE files.
+
+jgs-sector-signposts: MIT (signposts).
+    Signposts are MIT pointers; licence basis lives in each pack's PACK.yaml.

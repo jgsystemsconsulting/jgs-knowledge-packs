@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: jgs-knowledge-packs
+message: Index of JG Systems Consulting knowledge-pack repos.
+authors:
+  - name: JG Systems Consulting Ltd
+version: 0.1.0
+date-released: 2026-09-26
+url: https://github.com/jgsystemsconsulting/jgs-knowledge-packs
