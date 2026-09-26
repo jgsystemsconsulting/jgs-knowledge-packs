@@ -35,3 +35,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the mint, vet, build, gate, and index
 This hub is MIT. See [LICENSE](LICENSE).
 
 Per-repo licence summaries match the Licence column above. Each sector repo carries its own LICENSE (or pack-level basis for signposts). Details: [NOTICE](NOTICE).
+
+Each repo's own LICENSE file (reachable through its index link above) carries the authoritative per-pack licence text.
