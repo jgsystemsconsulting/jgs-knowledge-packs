@@ -105,7 +105,7 @@ def main() -> int:
         if len(cols) < 5:
             findings.append(f"row {i} ({repo}): expected >=5 cells, got {len(cols)}")
             continue
-        expected_repo = f"[{repo}](https://github.com/jgsystemsconsulting/{repo})"
+        expected_repo = f"[{repo}](https://github.com/systems-researcher/{repo})"
         if cols[0] != expected_repo:
             findings.append(f"row {i} Repo: got {cols[0]!r}, want {expected_repo!r}")
         if cols[1] != SECTORS[i]:
@@ -122,7 +122,7 @@ def main() -> int:
             findings.append(f"pack/signpost name missing from table: {name}")
 
     for repo in REPOS:
-        url = f"https://github.com/jgsystemsconsulting/{repo}"
+        url = f"https://github.com/systems-researcher/{repo}"
         if url not in table_blob:
             findings.append(f"GitHub URL missing from table: {url}")
 
