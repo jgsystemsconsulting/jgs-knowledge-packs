@@ -7,11 +7,11 @@ Agent skills knowledge packs for engineering sectors, reconstructed from public-
 | Repo | Sector | Packs & signposts | Licence | Release |
 |---|---|---|---|---|
 | [jgs-med-device-knowledge-packs](https://github.com/systems-researcher/jgs-med-device-knowledge-packs) | Medical devices: FDA software guidance as agent-readable reference notes | fda-med-device | Public Domain (US Government work) | v0.1.0 |
-| [jgs-aviation-knowledge-packs](https://github.com/systems-researcher/jgs-aviation-knowledge-packs) | Aviation: FAA order 8110.49 plus an avionics standards signpost | faa-8110-49, avionics-signpost | Public Domain (US Government work) + MIT signpost | v0.1.0 |
+| [jgs-aviation-knowledge-packs](https://github.com/systems-researcher/jgs-aviation-knowledge-packs) | Aviation: FAA order 8110.49 plus an avionics standards signpost | faa-8110-49, avionics-signpost | Public Domain (US Government work) + MPL-2.0 signpost | v0.1.0 |
 | [jgs-uk-defence-knowledge-packs](https://github.com/systems-researcher/jgs-uk-defence-knowledge-packs) | UK defence: JSP 815 safety system procedures under OGL | jsp-815 | Open Government Licence v3.0 | v0.1.0 |
-| [jgs-automotive-knowledge-packs](https://github.com/systems-researcher/jgs-automotive-knowledge-packs) | Automotive: NHTSA cybersecurity, ADS 2.0, and FMVSS landscape | nhtsa-vehicle, automotive-signpost, functional-safety-signpost | Public Domain (US Government work) + MIT signposts | v0.1.0 |
+| [jgs-automotive-knowledge-packs](https://github.com/systems-researcher/jgs-automotive-knowledge-packs) | Automotive: NHTSA cybersecurity, ADS 2.0, and FMVSS landscape | nhtsa-vehicle, automotive-signpost, functional-safety-signpost | Public Domain (US Government work) + MPL-2.0 signposts | v0.1.0 |
 | [jgs-nuclear-knowledge-packs](https://github.com/systems-researcher/jgs-nuclear-knowledge-packs) | Nuclear: NRC software-assurance regulatory guides and BTP 7-14 | nrc-nuclear | Public Domain (US Government work) | v0.1.0 |
-| [jgs-sector-signposts](https://github.com/systems-researcher/jgs-sector-signposts) | Rail, space, and maritime standards signposts (pointers only) | rail-signpost, space-signpost, maritime-signpost | MIT (signposts) | v0.1.0 |
+| [jgs-sector-signposts](https://github.com/systems-researcher/jgs-sector-signposts) | Rail, space, and maritime standards signposts (pointers only) | rail-signpost, space-signpost, maritime-signpost | MPL-2.0 (signposts) | v0.1.0 |
 
 ## Install
 
@@ -32,7 +32,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the mint, vet, build, gate, and index
 
 ## Licence
 
-This hub is MIT. See [LICENSE](LICENSE).
+This hub is MPL-2.0. See [LICENSE](LICENSE).
 
 Per-repo licence summaries match the Licence column above. Each sector repo carries its own LICENSE (or pack-level basis for signposts). Details: [NOTICE](NOTICE).
 

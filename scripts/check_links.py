@@ -37,11 +37,11 @@ PACKS_CELLS = [
 
 LICENCES = [
     "Public Domain (US Government work)",
-    "Public Domain (US Government work) + MIT signpost",
+    "Public Domain (US Government work) + MPL-2.0 signpost",
     "Open Government Licence v3.0",
-    "Public Domain (US Government work) + MIT signposts",
+    "Public Domain (US Government work) + MPL-2.0 signposts",
     "Public Domain (US Government work)",
-    "MIT (signposts)",
+    "MPL-2.0 (signposts)",
 ]
 
 PACK_NAMES = [
